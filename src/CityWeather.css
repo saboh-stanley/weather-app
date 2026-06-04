@@ -1,0 +1,61 @@
+.city-card {
+  background: linear-gradient(135deg, rgba(16, 26, 53, 0.9), rgba(7, 12, 34, 0.9));
+  backdrop-filter: blur(10px);
+  border-radius: 25px;
+  padding: 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s;
+  border: 1px solid rgba(75, 131, 255, 0.2);
+}
+
+.city-card:hover {
+  transform: translateY(-5px) scale(1.02);
+  border-color: rgba(75, 131, 255, 0.5);
+  box-shadow: 0 10px 30px rgba(106, 63, 201, 0.3);
+}
+
+.city-card h4 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #4B83FF;
+}
+
+.city-card img {
+  width: 60px;
+  height: 60px;
+}
+
+.city-temp {
+  font-size: 28px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.city-status {
+  font-size: 14px;
+  text-transform: capitalize;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.city-highlow {
+  font-size: 12px;
+  margin-top: 10px;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.loading-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 150px;
+}
+
+.city-loader {
+  width: 30px;
+  height: 30px;
+  border: 2px solid rgba(75, 131, 255, 0.3);
+  border-top: 2px solid #4B83FF;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
